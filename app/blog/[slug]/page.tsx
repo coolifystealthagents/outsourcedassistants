@@ -99,8 +99,8 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
   const aug23Guide = aug23BlogDetails[post.slug];
   const campaignGuide = aug23Guide ?? aug21Guide ?? aug20Guide ?? aug18Guide ?? aug17Guide ?? aug14Guide ?? aug13Guide ?? august12Guide;
   const isEvidenceGuide = Boolean(detail && 'kind' in detail && detail.kind === 'evidenceGuide');
-  const publicationDate = ('published' in post ? post.published : undefined) ?? (detail && 'kind' in detail && detail.kind === 'evidenceGuide' && 'published' in detail ? detail.published : '2026-07-25');
-  const publicationLabel = 'published' in post ? new Date(`${post.published}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : (detail && 'kind' in detail && detail.kind === 'evidenceGuide' && 'publishedLabel' in detail ? detail.publishedLabel : 'July 25, 2026');
+  const publicationDate = ('published' in post ? post.published : undefined) ?? (detail && 'kind' in detail && detail.kind === 'evidenceGuide' && 'published' in detail && typeof detail.published === 'string' ? detail.published : '2026-07-25');
+  const publicationLabel = 'published' in post ? new Date(`${post.published}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : (detail && 'kind' in detail && detail.kind === 'evidenceGuide' && 'publishedLabel' in detail && typeof detail.publishedLabel === 'string' ? detail.publishedLabel : 'July 25, 2026');
   const pageUrl = `${siteUrl}/blog/${post.slug}`;
   const faqs = campaignGuide?.faqs ?? detail?.faqs ?? [
     { question: 'What should I prepare before hiring?', answer: 'Prepare task examples, access rules, a review owner, and a short first-week checklist.' },
@@ -221,11 +221,11 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
                 </div>
               </section>
 
-              <figure className="article-chart" aria-labelledby="indicator-chart-title" aria-label={'ariaLabel' in detail.chart ? detail.chart.ariaLabel : 'Scrollable Philippines indicator chart'} tabIndex={0} data-visual={'marker' in detail.chart ? detail.chart.marker : 'philippines-digital-context-chart'}>
+              <figure className="article-chart" aria-labelledby="indicator-chart-title" aria-label={'ariaLabel' in detail.chart && typeof detail.chart.ariaLabel === 'string' ? detail.chart.ariaLabel : 'Scrollable Philippines indicator chart'} tabIndex={0} data-visual={'marker' in detail.chart && typeof detail.chart.marker === 'string' ? detail.chart.marker : 'philippines-digital-context-chart'}>
                 <figcaption id="indicator-chart-title"><strong>{detail.chart.title}</strong></figcaption>
                 <span className="scroll-cue">Swipe sideways to see the full chart →</span>
                 <svg viewBox="0 0 760 430" role="img" aria-labelledby="indicator-chart-title indicator-chart-desc">
-                  <desc id="indicator-chart-desc">{'description' in detail.chart ? detail.chart.description : 'Three separately scaled horizontal bars show 67.3 percent internet use, 7.14 fixed broadband subscriptions per 100 people, and 16.0 percent of service exports from ICT services in the Philippines in 2024.'}</desc>
+                  <desc id="indicator-chart-desc">{'description' in detail.chart && typeof detail.chart.description === 'string' ? detail.chart.description : 'Three separately scaled horizontal bars show 67.3 percent internet use, 7.14 fixed broadband subscriptions per 100 people, and 16.0 percent of service exports from ICT services in the Philippines in 2024.'}</desc>
                   <rect className="chart-panel" x="230" y="20" width="500" height="105" rx="12" />
                   <text x="20" y="67">Internet users</text><text className="chart-axis" x="245" y="108">0</text><text className="chart-axis chart-axis-end" x="705" y="108">100%</text><rect className="chart-bar" x="245" y="48" width="310" height="34" rx="8" /><text x="568" y="72">67.3%</text>
                   <rect className="chart-panel" x="230" y="145" width="500" height="105" rx="12" />
@@ -240,9 +240,9 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
               {detail.sections.slice(0, 2).map((section) => <section id={section.id} key={section.id}><h2>{section.title}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}{'links' in section && section.links ? <div className="article-links">{section.links.map((link) => <a href={link.href} key={link.href}>{link.label}</a>)}</div> : null}</section>)}
 
               <section aria-labelledby="buyer-checks">
-                <h2 id="buyer-checks">{'tableTitle' in detail ? detail.tableTitle : 'What to check before you hire'}</h2>
-                <p>{'tableIntro' in detail ? detail.tableIntro : 'Use the same checks for every candidate so the decision rests on evidence. A good process should also show you where your own brief or access plan is still weak.'}</p>
-                <div className="article-table-wrap" role="region" aria-label={'tableAriaLabel' in detail ? detail.tableAriaLabel : 'Scrollable hiring checks table'} tabIndex={0}><span className="scroll-cue">Swipe sideways to see all columns →</span><table><thead><tr><th>Check</th><th>Useful evidence</th><th>Warning sign</th></tr></thead><tbody>{detail.decisionTable.map((row) => <tr key={row.check}><th>{row.check}</th><td>{row.evidence}</td><td>{row.warning}</td></tr>)}</tbody></table></div>
+                <h2 id="buyer-checks">{'tableTitle' in detail && typeof detail.tableTitle === 'string' ? detail.tableTitle : 'What to check before you hire'}</h2>
+                <p>{'tableIntro' in detail && typeof detail.tableIntro === 'string' ? detail.tableIntro : 'Use the same checks for every candidate so the decision rests on evidence. A good process should also show you where your own brief or access plan is still weak.'}</p>
+                <div className="article-table-wrap" role="region" aria-label={'tableAriaLabel' in detail && typeof detail.tableAriaLabel === 'string' ? detail.tableAriaLabel : 'Scrollable hiring checks table'} tabIndex={0}><span className="scroll-cue">Swipe sideways to see all columns →</span><table><thead><tr><th>Check</th><th>Useful evidence</th><th>Warning sign</th></tr></thead><tbody>{detail.decisionTable.map((row) => <tr key={row.check}><th>{row.check}</th><td>{row.evidence}</td><td>{row.warning}</td></tr>)}</tbody></table></div>
               </section>
 
               <aside className="article-banner article-banner-alt" data-article-banner="2">
@@ -254,11 +254,11 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
 
               <blockquote className="expert-quote"><p>&quot;{detail.quote.text}&quot;</p><cite>{detail.quote.attribution} <a href={`#source-${detail.quote.source}`}>[{detail.quote.source}]</a></cite></blockquote>
 
-              <figure className="hiring-path" aria-labelledby="hiring-path-title" aria-label={'ariaLabel' in detail.graphic ? detail.graphic.ariaLabel : 'Scrollable assistant hiring path graphic'} tabIndex={0} data-visual={'marker' in detail.graphic ? detail.graphic.marker : 'assistant-hiring-path'}>
+              <figure className="hiring-path" aria-labelledby="hiring-path-title" aria-label={'ariaLabel' in detail.graphic && typeof detail.graphic.ariaLabel === 'string' ? detail.graphic.ariaLabel : 'Scrollable assistant hiring path graphic'} tabIndex={0} data-visual={'marker' in detail.graphic && typeof detail.graphic.marker === 'string' ? detail.graphic.marker : 'assistant-hiring-path'}>
                 <figcaption id="hiring-path-title"><strong>{detail.graphic.title}</strong></figcaption>
                 <span className="scroll-cue">Swipe sideways to see every step →</span>
                 <svg viewBox="0 0 900 300" role="img" aria-labelledby="hiring-path-title hiring-path-desc">
-                  <desc id="hiring-path-desc">{'description' in detail.graphic ? detail.graphic.description : 'A six-step path moves from scoping one queue through setup checks, a work sample, limited access, week-one review, and clean access closure.'}</desc><path d="M90 145 H810" />
+                  <desc id="hiring-path-desc">{'description' in detail.graphic && typeof detail.graphic.description === 'string' ? detail.graphic.description : 'A six-step path moves from scoping one queue through setup checks, a work sample, limited access, week-one review, and clean access closure.'}</desc><path d="M90 145 H810" />
                   {detail.graphic.steps.map((step, index) => { const x = 90 + index * 144; return <g key={step}><circle cx={x} cy="145" r="38" /><text className="path-number" x={x} y="153">{index + 1}</text><text className="path-label" x={x} y={index % 2 === 0 ? 78 : 230}>{step}</text></g>; })}
                 </svg>
                 <p>{detail.graphic.note}</p>
@@ -291,7 +291,7 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
               <p>{fallback?.answer ?? ('body' in post ? post.body[0] : `Start with one repeatable ${post.title.toLowerCase()} work lane. Give the Filipino assistant clear examples, a visible finish line, limited access, and a named reviewer before adding more responsibility.`)}</p>
               {'body' in post ? post.body.slice(1).map((paragraph) => <p key={paragraph}>{paragraph}</p>) : null}
               {'sources' in post ? <section aria-labelledby="authoritative-sources"><h2 id="authoritative-sources">Authoritative sources</h2><p>Use these primary guidance pages with your own policies and qualified advisers where needed.</p><ol className="article-sources">{post.sources.map((source)=><li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a></li>)}</ol></section> : null}
-              {relatedService ? <p data-topical-handoff="calendar-management-service">{relatedService.summary} <a href={relatedService.href}>{relatedService.label}</a>. {'boundary' in relatedService ? relatedService.boundary : 'Keep priority choices, exceptions, and meeting commitments with your team.'}</p> : null}
+              {relatedService ? <p data-topical-handoff="calendar-management-service">{relatedService.summary} <a href={relatedService.href}>{relatedService.label}</a>. {'boundary' in relatedService && typeof relatedService.boundary === 'string' ? relatedService.boundary : 'Keep priority choices, exceptions, and meeting commitments with your team.'}</p> : null}
               <h2>{fallback?.sectionTitle ?? 'Build the work lane'}</h2>
               <ul>{(fallback?.items ?? ['Write the recurring task and its finish rule', 'Share an approved example and the source system', 'Set response times, approval limits, and escalation rules', 'Review a small sample before widening the role']).map((item) => <li key={item}>{item}</li>)}</ul>
               <div className="article-links"><a href="/services/operations-reporting">Review the operations reporting work lane</a><a href="/services/project-coordination">Review the project coordination work lane</a></div>
