@@ -1,0 +1,11 @@
+
+.oa-index { display:flex; flex-wrap:wrap; gap:1rem 1.5rem; padding-block:1.15rem; }
+.oa-index a { text-decoration:underline; text-underline-offset:.23em; }
+.oa-group { padding-block:clamp(2.5rem,5vw,5rem); scroll-margin-top:9rem; }
+.oa-group > h2 { margin-bottom:1.2rem; }
+.oa-group .dx-service-grid { grid-auto-flow:dense; }
+.oa-example p { max-width:74ch; }
+.oa-example h3 { margin-top:1.5rem; }
+.oa-faq { display:block !important; }
+.oa-faq > div:first-child { text-align:center; margin-bottom:2rem; }
+.oa-faq > div:last-child { max-width:52rem; margin-inline:auto; }
