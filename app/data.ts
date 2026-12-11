@@ -28,6 +28,12 @@ export const services = [
   { slug: "recruitment-scheduling", title: "Recruitment Scheduling", desc: "Filipino assistant specialists can handle recruitment scheduling with documented workflows, approval limits, and owner review." },
   { slug: "customer-follow-up", title: "Customer Follow-Up", desc: "Filipino assistant specialists can handle customer follow-up with documented workflows, approval limits, and owner review." },
   { slug: "operations-reporting", title: "Operations Reporting", desc: "Filipino assistant specialists can handle operations reporting with documented workflows, approval limits, and owner review." },
+  { slug: "hr-administrative-support-virtual-assistant", title: "HR Administration Support", desc: "Keep approved employee onboarding and recurring HR requests in a current record with named owners, dates, and review steps." },
+  { slug: "website-content-updates", title: "Website Content Update Support", desc: "Prepare and verify routine website updates in your content management system using an approved request, preview, and publishing handoff." },
+  { slug: "academic-literature-search-support", title: "Academic Literature Search Support", desc: "Prepare a reproducible search log, verified references, and publication summaries that keep methods, findings, and limitations traceable." },
+  { slug: "workflow-automation-assistant", title: "Workflow Automation Support", desc: "Map a recurring workflow, prepare a limited automation under your approved tool rules, and give the owner a test and maintenance handoff." },
+  { slug: "virtual-assistant-bookkeeping-services", title: "Virtual Assistant Bookkeeping Support", desc: "Keep approved invoice, payment follow-up, and bookkeeping prep tasks organized for your finance reviewer." },
+  { slug: "event-planning-assistance", title: "Virtual Event Planning Assistance", desc: "Coordinate event timelines, vendor and attendee follow-ups, and the approved run of show so your organizer can see what is ready." },
 ] as const;
 export const serviceDetails = {
   'operations-support': {

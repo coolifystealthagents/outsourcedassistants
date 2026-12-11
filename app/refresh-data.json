@@ -310,7 +310,8 @@
         "Work a released update or cleanup queue",
         "Compare requested fields with approved sources",
         "Apply routine changes and record evidence",
-        "Route duplicates, ownership, and consent questions"
+        "Route duplicates, ownership, and consent questions",
+        "Capture forms and document fields to approved spreadsheets, databases or CRM records, with source links and held items visible."
       ],
       "outputs": [
         "Verified record updates",
@@ -350,6 +351,10 @@
         {
           "question": "How is quality reviewed?",
           "answer": "Sample completed work beside its source evidence, check required fields and handoffs, then repair unclear instructions before increasing scope."
+        },
+        {
+          "question": "Can the team enter data from more than one source?",
+          "answer": "Yes. Define the approved field map, authoritative source order, record identifiers and duplicate handling. Compare a sample of staged entries to their original forms before release."
         }
       ],
       "position": "50% 28%"
@@ -374,7 +379,8 @@
         "Define the decision question and evidence limits",
         "Search approved source types and record retrieval details",
         "Extract claims with links and context",
-        "Flag conflicts, gaps, and items needing owner judgment"
+        "Flag conflicts, gaps, and items needing owner judgment",
+        "Compile dated public market and fund facts with a source table and agreed reporting period."
       ],
       "outputs": [
         "Source-led findings",
@@ -414,6 +420,10 @@
         {
           "question": "How is quality reviewed?",
           "answer": "Sample completed work beside its source evidence, check required fields and handoffs, then repair unclear instructions before increasing scope."
+        },
+        {
+          "question": "Can you research funds or markets for a financial team?",
+          "answer": "The role can collect approved public sources, performance periods and market news with reference dates. Your qualified team verifies the data, interprets results and approves recommendations."
         }
       ],
       "position": "50% 72%"
@@ -438,7 +448,8 @@
         "Confirm the source file and current template",
         "Apply styles, spacing, tables, and page structure",
         "Check headings, links, figures, and export quality",
-        "Return the formatted file with a change note"
+        "Return the formatted file with a change note",
+        "Populate client-approved legal templates from authorized source information and assemble packets for qualified review."
       ],
       "outputs": [
         "Formatted and checked files",
@@ -478,6 +489,10 @@
         {
           "question": "How is quality reviewed?",
           "answer": "Sample completed work beside its source evidence, check required fields and handoffs, then repair unclear instructions before increasing scope."
+        },
+        {
+          "question": "Can an assistant prepare a legal document using our template?",
+          "answer": "Yes, for approved fill-in, formatting and document assembly. Your attorney or authorized legal owner sets requirements, interprets language, and approves the result before it is used."
         }
       ],
       "position": "50% 50%"
@@ -502,7 +517,8 @@
         "Collect updates from named work owners",
         "Update the approved tracker with source notes",
         "Surface dependencies, overdue items, and blocked decisions",
-        "Prepare the next review and accepted action list"
+        "Prepare the next review and accepted action list",
+        "Coordinate approved vendor orders and track promised delivery dates in the project record."
       ],
       "outputs": [
         "Current project records",
@@ -542,6 +558,10 @@
         {
           "question": "How is quality reviewed?",
           "answer": "Sample completed work beside its source evidence, check required fields and handoffs, then repair unclear instructions before increasing scope."
+        },
+        {
+          "question": "Can the assistant coordinate suppliers and orders?",
+          "answer": "Yes, within approved vendor and ordering rules. Record the request, confirmation and due date. The budget owner approves purchases and any supplier changes."
         }
       ],
       "position": "50% 64%"
@@ -694,7 +714,8 @@
         "Validate the original commitment and current status",
         "Use the approved channel and message",
         "Record the customer response in their words",
-        "Assign the next action or approved close state"
+        "Assign the next action or approved close state",
+        "Distribute approved online surveys, record responses and prepare a usable response file for the reviewer."
       ],
       "outputs": [
         "Owned next actions",
@@ -734,6 +755,10 @@
         {
           "question": "How is quality reviewed?",
           "answer": "Sample completed work beside its source evidence, check required fields and handoffs, then repair unclear instructions before increasing scope."
+        },
+        {
+          "question": "Can an assistant administer an online survey?",
+          "answer": "Use approved questions and a permissioned contact list. Record invitations, completion and incomplete outcomes separately, check possible duplicates, and give the owner a sourced results summary."
         }
       ],
       "position": "50% 50%"
@@ -800,6 +825,343 @@
           "answer": "Sample completed work beside its source evidence, check required fields and handoffs, then repair unclear instructions before increasing scope."
         }
       ],
+      "position": "50% 50%"
+    },
+    {
+      "slug": "hr-administrative-support-virtual-assistant",
+      "title": "HR Administration Support",
+      "description": "Keep approved employee onboarding and recurring HR requests in a current record with named owners, dates, and review steps.",
+      "audience": [
+        "Lean HR teams with an approved checklist, restricted employee systems, and authorized reviewers."
+      ],
+      "problem": "A new starter can look ready in a spreadsheet while access, forms, or a manager introduction are still open. Put each required step on the same dated checklist and keep owner decisions visible.",
+      "inputs": [
+        "Approved onboarding checklist and start dates",
+        "Employee record and retention rules",
+        "Named payroll, access and HR decision owners"
+      ],
+      "work": [
+        "Collect forms through the approved channel and flag missing requirements.",
+        "Schedule approved orientation and check-ins.",
+        "Track equipment and access requests and route questions from the HR inbox.",
+        "Prepare a current start-day readiness view for the manager."
+      ],
+      "outputs": [
+        "An employee-by-employee checklist with source links",
+        "A separate restricted log of exceptions",
+        "A status summary with responsible owners and deadlines"
+      ],
+      "controls": [
+        "Verify checklist version and authorized access.",
+        "Check permission before opening or sharing employee data.",
+        "Escalate unresolved starter dependencies without copying sensitive details into general channels."
+      ],
+      "boundaries": [
+        "HR owns employment policy and eligibility.",
+        "Authorized owners approve system access, payroll and employee records changes."
+      ],
+      "scenarios": [
+        "A starter changes their first day. Update the checklist and confirm the new date with orientation, equipment and access owners. Keep the original date in the activity record.",
+        "A signed form is missing. Send the approved request and show who must confirm it before the item can close."
+      ],
+      "workflow": [
+        "Open the checklist with the approved start date and named team owners.",
+        "Track forms, scheduled meetings and other readiness steps against the source.",
+        "Confirm who owns every item still open before the first day."
+      ],
+      "faqs": [
+        {
+          "question": "Can the assistant help before an employee’s first day?",
+          "answer": "Yes. The role can track forms, request approved equipment and arrange orientation. HR resolves employment paperwork exceptions and the approver authorizes access."
+        },
+        {
+          "question": "Who sees incomplete record details?",
+          "answer": "Restrict the source file to roles your HR team approves. A manager status can show progress and owners using the fields HR permits."
+        }
+      ],
+      "image": "/refresh-20261113/hr-administrative-support-virtual-assistant.webp",
+      "alt": "Colleagues looking over an onboarding checklist at a desk",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "website-content-updates",
+      "title": "Website Content Update Support",
+      "description": "Prepare and verify routine website updates in your content management system using an approved request, preview, and publishing handoff.",
+      "audience": [
+        "Site owners with recurring changes to approved copy, listings, hours or contact details."
+      ],
+      "problem": "A simple hours change can leave the old information on service listings and contact links. Start with a page inventory and confirm which changes include dates, new destinations, or related metadata.",
+      "inputs": [
+        "Approved copy, asset or source text",
+        "Page URL and content management permissions",
+        "Editorial, design and publishing owners"
+      ],
+      "work": [
+        "Record requested URLs, approved wording, affected links and date.",
+        "Stage the revision in the approved system.",
+        "Review heading wraps, links, desktop and mobile display, and image text.",
+        "Keep a dated change log and let the publishing owner approve release."
+      ],
+      "outputs": [
+        "A preview or draft revision linked to the request",
+        "An approval and publishing log",
+        "Post-publish verification and rollback references"
+      ],
+      "controls": [
+        "Check link destinations and page title.",
+        "Compare approved copy against the preview and live page.",
+        "Keep old content available in version history under the client’s rules."
+      ],
+      "boundaries": [
+        "The site owner approves substantive content, SEO, styles and release.",
+        "The administrator controls account levels and production access."
+      ],
+      "scenarios": [
+        "A local office changes its support hours. Update approved pages and link text together, then have the owner review the mobile preview and verify the contact route after publishing.",
+        "Two teams send different descriptions for the same page. Put both in the review request and pause publishing until the editorial owner approves one."
+      ],
+      "workflow": [
+        "Record the request and identify related pages.",
+        "Stage and preview the approved change.",
+        "Send the verification record to the publisher and check the public page after release."
+      ],
+      "faqs": [
+        {
+          "question": "Can we update service listings and blog posts?",
+          "answer": "Yes, for approved edits in the supported content system. Confirm text, attachments, accessibility, and permissions when scoping the queue."
+        },
+        {
+          "question": "How do you handle a publishing error?",
+          "answer": "Record the affected URL and what changed. Follow the client’s version restore process and ask the publishing owner to approve any rollback."
+        }
+      ],
+      "image": "/refresh-20261113/website-content-updates.webp",
+      "alt": "Colleagues reviewing a content preview on a computer",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "academic-literature-search-support",
+      "title": "Academic Literature Search Support",
+      "description": "Prepare a reproducible search log, verified references, and publication summaries that keep methods, findings, and limitations traceable.",
+      "audience": [
+        "Research teams with a defined question, databases they can access, and a reviewer for study inclusion and interpretation."
+      ],
+      "problem": "Search results can look comprehensive while missing an important synonym or including multiple versions of the same publication. Record the exact search, date, databases, and screened record identifiers so your reviewer can repeat it.",
+      "inputs": [
+        "Defined research question, databases and access",
+        "Inclusion rules, date limits and citation style",
+        "Approved summary template and reviewer"
+      ],
+      "work": [
+        "Run the documented search and log the exact search and date.",
+        "Identify duplicate records and confirm DOI, title, author and date against the source.",
+        "Summarize methods, sample, main findings and stated limitations with page or section references.",
+        "Route missing full text, conflicting metadata or uncertain inclusion to the named reviewer."
+      ],
+      "outputs": [
+        "Reproducible search and screening log",
+        "Verified citation table with unresolved discrepancies",
+        "Publication summaries with links to original findings and limitations"
+      ],
+      "controls": [
+        "Check corrections or alternate versions against authoritative publication records.",
+        "Separate author conclusions from reviewer observations.",
+        "Sample summaries against their source passages before delivery."
+      ],
+      "boundaries": [
+        "The research lead sets criteria and determines eligibility.",
+        "The reviewer interprets evidence and approves conclusions.",
+        "Access and use of licensed material follow source permissions."
+      ],
+      "scenarios": [
+        "A preprint and final article appear in two databases. Link both records, check the publication identifiers, and ask the review lead which version belongs in the evidence table.",
+        "A survey reports associations but has incomplete follow-up. Capture both the reported association and the limitation so the reviewer does not lose that context."
+      ],
+      "workflow": [
+        "Save the approved question, search instructions and screening rules.",
+        "Run and log the search, then check metadata and relevance under the supplied checklist.",
+        "Return each publication summary with its source and the items that need reviewer judgment."
+      ],
+      "faqs": [
+        {
+          "question": "How do you check references for a manuscript?",
+          "answer": "Match in-text citations to the bibliography, verify bibliographic fields against source records, and flag source or formatting discrepancies for review."
+        },
+        {
+          "question": "Can you summarize a paper when only the abstract is available?",
+          "answer": "Label the abstract as the only record consulted and flag missing full text. Do not infer methods, findings or limitations beyond the available source."
+        }
+      ],
+      "image": "/refresh-20261113/academic-literature-search-support.webp",
+      "alt": "Research assistant comparing a paper source with a laptop",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "workflow-automation-assistant",
+      "title": "Workflow Automation Support",
+      "description": "Map a recurring workflow, prepare a limited automation under your approved tool rules, and give the owner a test and maintenance handoff.",
+      "audience": [
+        "Teams with repeatable tasks, an approved automation platform, and an administrator who owns production."
+      ],
+      "problem": "Automating a task can create duplicate tickets or silent skips when trigger rules are unclear. Write down when the workflow starts, which fields are required, and what should happen when a step cannot complete.",
+      "inputs": [
+        "Current process, sample records and allowed integrations",
+        "Approved test workspace and owner",
+        "Expected outcomes, failure rules and release permissions"
+      ],
+      "work": [
+        "Map the trigger, required fields, decisions and owners.",
+        "Configure or draft the approved workflow in a test environment.",
+        "Test ordinary records, missing fields, duplicate triggers and failed handoffs.",
+        "Track approved changes and prepare the owner’s maintenance instructions."
+      ],
+      "outputs": [
+        "Workflow map and test cases",
+        "Exception behavior and recovery notes",
+        "Versioned release and ongoing review checklist"
+      ],
+      "controls": [
+        "Use sample records with permission.",
+        "Document duplicate detection and the expected retry or manual path.",
+        "Run owner-approved test cases before a production change."
+      ],
+      "boundaries": [
+        "The system owner authorizes integrations, permissions and release.",
+        "Your process owner decides policy changes and consequential actions."
+      ],
+      "scenarios": [
+        "An onboarding form is submitted twice. A stable record ID lets the test show one task and a duplicate alert. Confirm the allowed behavior with the system owner before enabling it.",
+        "A required owner field is blank. Send the record to the review queue instead of generating a task with no owner."
+      ],
+      "workflow": [
+        "Map the manual loop and agree which events should trigger a change.",
+        "Build the approved test version, including blocked and repeated records.",
+        "Hand the owner the test outcomes, approval controls, and maintenance steps."
+      ],
+      "faqs": [
+        {
+          "question": "Can you turn on the automation in production?",
+          "answer": "Production access and release are controlled by your administrator. The assistant prepares the configuration and evidence and can support an authorized release process."
+        },
+        {
+          "question": "What happens when a connector stops working?",
+          "answer": "Use the documented failure alert and manual path. Preserve the record ID and last completed step so the owner can decide how to recover without duplication."
+        }
+      ],
+      "image": "/refresh-20261113/workflow-automation-assistant.webp",
+      "alt": "An operations team reviewing a workflow at computer workstations",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "virtual-assistant-bookkeeping-services",
+      "title": "Virtual Assistant Bookkeeping Support",
+      "description": "Keep approved invoice, payment follow-up, and bookkeeping prep tasks organized for your finance reviewer.",
+      "audience": [
+        "Small business finance teams that need a documented weekly source-to-ledger handoff with internal approvals."
+      ],
+      "problem": "When invoices, receipts and payment promises arrive in different tools, it becomes hard to tell what really posted. Give reviewers one list that separates drafts, issued invoices, reported payments, and unresolved differences.",
+      "inputs": [
+        "Approved chart and billing or expense rules",
+        "Source records, receipt files, invoices and reviewer access rules",
+        "Payment reminders and named finance owner"
+      ],
+      "work": [
+        "Draft invoices from approved charges and customer details.",
+        "Collect and index receipts and prepare transaction records.",
+        "Track authorized reminders and any reported payment.",
+        "Compare the source records with the ledger and route unresolved discrepancies to finance."
+      ],
+      "outputs": [
+        "A draft or issued invoice register with source links",
+        "Prepared bookkeeping records and missing receipt list",
+        "Weekly reconciliation questions and follow-up notes"
+      ],
+      "controls": [
+        "Tie prepared records to source identifiers.",
+        "Keep reported and cleared payments in separate statuses.",
+        "Check contact permission and approval before sending reminders."
+      ],
+      "boundaries": [
+        "Your finance owner sets accounting treatment, approves entries and issues credits.",
+        "Your authorized team controls payment release, collections and filings."
+      ],
+      "scenarios": [
+        "A client says they paid a partial invoice. Record the date and reported payment without closing it. The finance owner verifies the bank or payment processor and decides how to apply any remainder.",
+        "An expense receipt is missing its business purpose. Hold the transaction in the review queue and request only the fields the owner needs."
+      ],
+      "workflow": [
+        "Agree the sources, daily capture steps, and weekly review date.",
+        "Prepare and label each item using the approved worklists.",
+        "Give finance a reconciled status record and a list of decisions still open."
+      ],
+      "faqs": [
+        {
+          "question": "Can the assistant prepare invoices and reminders?",
+          "answer": "Yes, when rates, templates, and approval rules are documented. The authorized owner decides charges, credits and release, and billing handles disputes."
+        },
+        {
+          "question": "Who approves changes to a ledger entry?",
+          "answer": "The finance reviewer decides. The assistant can prepare the correction with the source record, original entry, and explanation."
+        }
+      ],
+      "image": "/refresh-20261113/virtual-assistant-bookkeeping-services.webp",
+      "alt": "Bookkeeping assistant reviewing paperwork beside a computer",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "event-planning-assistance",
+      "title": "Virtual Event Planning Assistance",
+      "description": "Coordinate event timelines, vendor and attendee follow-ups, and the approved run of show so your organizer can see what is ready.",
+      "audience": [
+        "Teams planning workshops, off-sites or customer events with a named organizer and venue owner."
+      ],
+      "problem": "A calendar invite does not prove a speaker, room, or vendor is ready. Mark tentative, confirmed and overdue tasks separately and keep each dependency with the person who can act on it.",
+      "inputs": [
+        "Event brief, vendor and speaker contacts",
+        "Approved budget rules, venue plan, and communication templates",
+        "Named organizer and decision deadlines"
+      ],
+      "work": [
+        "Maintain the run of show, vendor checklist and staff coverage.",
+        "Coordinate approved speaker details, calendar invitations, travel planning and accessibility questions.",
+        "Update the organizer on incomplete dependencies and share approved revisions.",
+        "Capture remaining commitments and follow-ups after the event."
+      ],
+      "outputs": [
+        "Versioned event and staffing checklist",
+        "Vendor confirmations and pending-items log",
+        "Post-event action and confirmation record"
+      ],
+      "controls": [
+        "Check the latest time zone, location and venue instructions.",
+        "Separate requested bookings from confirmed ones.",
+        "Send updates only to approved audiences."
+      ],
+      "boundaries": [
+        "The organizer approves venue, budget, suppliers and schedule changes.",
+        "Venue or event owners handle safety, accessibility decisions and public commitments."
+      ],
+      "scenarios": [
+        "A speaker’s flight changes and the rehearsal conflicts. Prepare two options and send them to the organizer with the event and travel effects. Send revised invitations only after a decision.",
+        "A vendor has received the brief but has not confirmed setup time. Keep that item pending in the run of show and notify the vendor owner before dependent bookings are released."
+      ],
+      "workflow": [
+        "Set the schedule and assign each event dependency.",
+        "Track confirmations and approved schedule revisions.",
+        "Hand over unresolved tasks with related source and next owner."
+      ],
+      "faqs": [
+        {
+          "question": "Can the assistant book travel or vendors?",
+          "answer": "Prepare options and routes to designated approvers. Book only within the rules and permissions that the event owner has documented."
+        },
+        {
+          "question": "How do we handle a late run-of-show change?",
+          "answer": "Update the version, note which people or vendors are affected, and wait for the organizer’s decision before sending the new instructions."
+        }
+      ],
+      "image": "/refresh-20261113/event-planning-assistance.webp",
+      "alt": "Administrative assistant working from a color-coded planning sheet",
       "position": "50% 50%"
     }
   ],
