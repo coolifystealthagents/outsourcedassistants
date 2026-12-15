@@ -1,0 +1,110 @@
+{
+  "academic-literature-search-support": {
+    "heading": "Show which search decisions affect what was found",
+    "example": "Two approved databases return overlapping article records. Capture each query, date, and selection rule, then remove duplicates with a clear record of included citations. Have the research owner review ambiguous abstracts.",
+    "question": "Who decides whether an article is methodologically suitable?",
+    "answer": "The research owner assesses the evidence. Administrative support can document retrieval, inclusion questions, and full-text availability."
+  },
+  "crm-administration": {
+    "heading": "Catch stale contact data before a bulk update",
+    "example": "A contact list includes old email domains but the CRM has more recent activity. Stage the changes, preserve original values in the review sheet, and hold disputed records until the CRM owner confirms the source to use.",
+    "question": "What should a bulk change handoff contain?",
+    "answer": "Give the reviewer the upload source, affected fields, validation counts, and exceptions still awaiting a decision."
+  },
+  "customer-follow-up": {
+    "heading": "Keep a promised follow-up linked to the last exchange",
+    "example": "A customer replies after a reminder sequence has been scheduled. Pause the next reminder under the approved rules, record their actual question, and assign the next response with the earlier commitment visible.",
+    "question": "Can an assistant make a new service or price commitment?",
+    "answer": "Use approved messaging and route requests for a new commitment to the accountable business owner."
+  },
+  "document-formatting": {
+    "heading": "Preserve a reviewer’s annotations during a template update",
+    "example": "An older proposal has comments attached to sections that move in the new template. Keep the marked-up original, transfer approved text to the new version, and flag annotations that need author confirmation.",
+    "question": "What is included in the handoff for approval?",
+    "answer": "Provide the clean draft, version history, and unresolved formatting or content decisions with source references."
+  },
+  "event-planning-assistance": {
+    "heading": "Update an attendee instruction after a venue change",
+    "example": "A venue shifts the check-in desk after reminder material is drafted. Confirm the new location with the event owner and flag every scheduled communication carrying the old directions.",
+    "question": "Can the assistant approve venue fees or changes?",
+    "answer": "The authorized event owner approves commercial changes. Assistance can document revised terms and distribute approved instructions."
+  },
+  "executive-calendar-management": {
+    "heading": "Preserve briefing time after a meeting moves",
+    "example": "A priority meeting moves into a previously reserved preparation block. Show the scheduling conflict alongside the material deadline and present two approved alternatives before the executive loses the preparation slot.",
+    "question": "Who chooses between conflicting priority meetings?",
+    "answer": "Use the standing calendar rules for routine decisions and route trade-offs outside those rules to the executive or delegate."
+  },
+  "expense-administration": {
+    "heading": "Prevent a forwarded receipt from turning into a second claim",
+    "example": "A receipt arrives in email and again through the expense form. Link both submissions to one work item, attach its payment reference, and send any unclear duplicate to the approver.",
+    "question": "Can an assistant approve a charge outside the expense policy?",
+    "answer": "The designated approver decides the exception. The assistant can assemble its source records and explain what needs review."
+  },
+  "hr-administrative-support-virtual-assistant": {
+    "heading": "Track an HR form with the appropriate access controls",
+    "example": "A routine form is incomplete and needs a manager’s confirmation. Record only the status and due date in the shared tracker. Keep the form and its contents in the approved restricted folder.",
+    "question": "Who can make employee status decisions?",
+    "answer": "The employer’s authorized HR team makes those decisions. Administrative assistance tracks forms, reminders, and approved records."
+  },
+  "inbox-triage": {
+    "heading": "Identify the next owner when a thread contains several requests",
+    "example": "One email covers an event invitation and a request for an invoice. Route each item to its proper owner and retain the original thread so both can see the source and any promised reply date.",
+    "question": "Can inbox rules be changed during the engagement?",
+    "answer": "Have the inbox owner approve new rules and test them on representative messages before applying them broadly."
+  },
+  "meeting-preparation": {
+    "heading": "Make a late agenda addition visible to the facilitator",
+    "example": "A speaker adds a discussion topic after the meeting pack is circulated. Version the agenda, identify the time and materials it affects, and send the facilitator a short summary for approval.",
+    "question": "How should decisions and background material be presented?",
+    "answer": "Label each item by the requested outcome and link the source from the current version of the agenda."
+  },
+  "operations-reporting": {
+    "heading": "Track a metric correction after a weekly cutoff",
+    "example": "A source owner supplies a corrected count after the weekly dashboard is shared. Preserve the earlier snapshot and label the changed figure with the new source date and the reason for correction.",
+    "question": "When can a provisional figure be used?",
+    "answer": "Follow the reporting owner’s agreed procedure and label the source, cutoff, and outstanding validation clearly."
+  },
+  "project-coordination": {
+    "heading": "Track two dependencies on the same decision",
+    "example": "A supplier and an internal reviewer are both waiting on a revised brief. Link both tasks to the approval request and notify the project owner of the latest time a decision can land without moving either date.",
+    "question": "What belongs in a weekly project handoff?",
+    "answer": "Provide completed work, pending approvals, open dependencies, and one named next owner per open item."
+  },
+  "recruitment-scheduling": {
+    "heading": "Handle a reschedule without duplicating candidate invitations",
+    "example": "An interviewer offers two new slots after the original invitation was accepted. Confirm availability with the candidate, replace the invite, and verify the old calendar event was closed under the recruiter’s procedure.",
+    "question": "Who approves candidate communications?",
+    "answer": "The recruiting owner approves templates and messages for exceptions. Scheduling assistance keeps the invitation history current."
+  },
+  "research-assistance": {
+    "heading": "Show reviewers when two sources describe different scopes",
+    "example": "Two industry reports use the same label for different populations. Record each definition and date next to the cited result and send the distinction to the research owner before combining findings.",
+    "question": "Can source summaries include unresolved disagreements?",
+    "answer": "Yes. Give both sources, define the disagreement, and identify what remains uncertain so the reviewer can judge relevance."
+  },
+  "travel-planning-support": {
+    "heading": "Track a travel change through the whole itinerary",
+    "example": "A flight moves to a later arrival and now conflicts with ground transport and hotel check-in. Update the linked itinerary items and flag any fee or reservation change that still needs the traveler’s approval.",
+    "question": "Who approves changes with a cost or policy impact?",
+    "answer": "The traveler or authorized trip owner approves those changes. Support gathers options, terms, and booking references for review."
+  },
+  "virtual-assistant-bookkeeping-services": {
+    "heading": "Keep an uncategorized receipt in the review queue",
+    "example": "An owner forwards a receipt with no clear business purpose. Match it to the recorded charge where possible, add the missing information request, and leave categorization with the authorized reviewer.",
+    "question": "What can the assistant prepare at month end?",
+    "answer": "Organize transaction records, receipt status, and unresolved items under the company’s procedures for finance review."
+  },
+  "website-content-updates": {
+    "heading": "Show which URLs would change before publishing",
+    "example": "A page owner provides a revised title and new image for a published page. Stage the update, confirm image rights and destination links under the approved workflow, and submit a preview with the existing URL and changed fields.",
+    "question": "Who approves publishing and redirects?",
+    "answer": "The site owner authorizes publication and any redirect. The assistant can prepare previews and verify the approved update."
+  },
+  "workflow-automation-assistant": {
+    "heading": "Test what happens when a required input is missing",
+    "example": "A draft automation passes an ordinary intake but drops the destination owner when a form field is empty. Record the test case and expected behavior, then let the workflow owner approve the handling rule before rollout.",
+    "question": "What goes into an automation handoff?",
+    "answer": "Provide the trigger, accepted inputs, test results, known exceptions, and who owns recovery and approval."
+  }
+}
