@@ -126,3 +126,7 @@ main>.section>.container.cards>.card li{margin-bottom:9px;line-height:1.55;color
 .prose p{font-size:17px;line-height:1.75;margin-bottom:1.1em}
 @media(max-width:1150px){.article-layout{grid-template-columns:210px minmax(0,1fr) 240px;gap:24px}}
 @media(max-width:950px){.article-layout{grid-template-columns:minmax(0,1fr)}.article-layout>.toc{display:none}.toc-mobile{display:block;position:static;max-height:none;margin-bottom:24px;background:var(--surface);padding:14px 16px;border:0}.toc-mobile summary{cursor:pointer;font-weight:700}.toc-mobile[open] a{margin-top:10px}}
+
+
+/* Contrast for editorial labels, controls and section headings */
+html:root:has(link[rel="canonical"][href*="/blog/"]) body main > section.final-cta > a.btn.primary{color:#fff!important}
