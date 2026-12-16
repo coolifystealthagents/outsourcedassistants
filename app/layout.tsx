@@ -30,4 +30,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           async
         />
         <script defer data-website-id="dc_lomhbdtxw9hnfj" data-domain="outsourcedassistants.com" src="https://databull.stealthagents.us/js/script.js"></script>
-</body></html>; }
+<PostCoverAssets /></body></html>; }
+
+import PostCoverAssets from "./PostCoverAssets";
