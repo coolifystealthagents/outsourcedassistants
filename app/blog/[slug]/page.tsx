@@ -135,7 +135,7 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
           <span className="eyebrow">Philippines staffing guide</span>
           <h1>{post.title}</h1>
           <p className="lead">{post.excerpt}</p><div className='blog-standards-strip' aria-label='Article standards'><span>Source-backed guidance</span><span>Contextual internal links</span><span>Practical operating controls</span></div><p className='article-date'>Published: <time dateTime={publicationDate}>{publicationLabel}</time>{fallbackUpdated ? <> · Updated <time dateTime={fallbackUpdated}>{new Date(`${fallbackUpdated}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time></> : null} · {post.minutes} minute read</p>
-          <figure className="editorial-hero"><img src={'image' in post ? post.image : '/aug19-heroes/source-of-truth-map.webp'} alt={`${post.title} operational guide`} /><figcaption>Operational guidance works best when the queue, evidence, exception path, and accountable owner are visible together.</figcaption></figure>
+          <figure className="editorial-hero"><img src={'image' in post ? post.image : '/aug19-heroes/outsourced-assistant-source-of-truth-map.webp'} alt={`${post.title} operational guide`} /><figcaption>Operational guidance works best when the queue, evidence, exception path, and accountable owner are visible together.</figcaption></figure>
           <EditorialToc />
 
           {campaignGuide ? (
