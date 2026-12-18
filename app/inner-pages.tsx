@@ -1,6 +1,7 @@
 import serviceReviews from "./services/service-reviews.json";
 import { assistantBriefs } from './services/assistant-briefs';
 import { servicePlaybooks } from './services/service-playbooks';
+import { servicePhotoFraming } from './services/service-photo-framing';
 import type {ReactNode} from 'react';
 import data from './refresh-data.json';
 import reviews from './refresh-reviews.json';
@@ -24,6 +25,10 @@ function WorkflowIcon({index}:{index:number}) {
 
 export function ServiceDetail({content:s}:{content:ServiceContent}) {
   const photo=d.services.find(x=>x.slug===s.slug)!;
+  const framing=servicePhotoFraming[s.slug];
+  const isPortrait=framing.height > framing.width;
+  const photoFrame=framing.squareCrop ? "square" : isPortrait ? "portrait" : "landscape";
+  const photoAspect=framing.squareCrop ? "1 / 1" : isPortrait ? "5 / 6" : `${framing.width} / ${framing.height}`;
   const brief=assistantBriefs[s.slug];
   const review=serviceReviews[s.slug as keyof typeof serviceReviews];
   const playbook=servicePlaybooks[s.slug];
@@ -42,7 +47,7 @@ export function ServiceDetail({content:s}:{content:ServiceContent}) {
   return <div className={'ip-page ip-service ip-'+d.theme} data-service-editorial-page="">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
     <InnerMotion/>
-    <header className="ip-service-hero ip-wrap" aria-labelledby="service-title">
+    <header className="ip-service-hero ip-wrap" data-photo-orientation={isPortrait ? "portrait" : "landscape"} data-photo-frame={photoFrame} aria-labelledby="service-title">
       <div className="ip-service-heading">
         <a className="ip-back" href="/services">← All services</a>
         <p className="ip-kicker">{d.brand}</p>
@@ -50,8 +55,8 @@ export function ServiceDetail({content:s}:{content:ServiceContent}) {
         <p className="ip-lead">{description}</p>
         <div className="ip-actions"><Button>{cta}</Button><a className="ip-text-link" href="#scope">Explore the scope ↓</a></div>
       </div>
-      <figure className="ip-service-photo">
-        <img src={photo.image} style={{objectPosition:photo.position}} alt={photo.alt} width="1600" height="1000" fetchPriority="high"/>
+      <figure className="ip-service-photo" style={{aspectRatio:photoAspect}}>
+        <img src={photo.image} style={{objectPosition:framing.position}} alt={photo.alt} width={framing.width} height={framing.height} fetchPriority="high"/>
       </figure>
     </header>
 

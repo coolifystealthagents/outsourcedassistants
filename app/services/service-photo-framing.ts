@@ -1,0 +1,21 @@
+// Intrinsic source dimensions and hero-only crop focal points.
+export const servicePhotoFraming: Record<string, { width: number; height: number; position: string; squareCrop?: true }> = {
+  "executive-calendar-management": { width: 2200, height: 1467, position: "50% 50%" },
+  "inbox-triage": { width: 2200, height: 3300, position: "50% 48%", squareCrop: true },
+  "travel-planning-support": { width: 2200, height: 3300, position: "50% 42%" },
+  "meeting-preparation": { width: 2200, height: 3300, position: "50% 43%" },
+  "crm-administration": { width: 2200, height: 3300, position: "50% 30%", squareCrop: true },
+  "research-assistance": { width: 2200, height: 3300, position: "50% 100%", squareCrop: true },
+  "document-formatting": { width: 2200, height: 1467, position: "50% 50%" },
+  "project-coordination": { width: 2200, height: 3300, position: "50% 100%", squareCrop: true },
+  "expense-administration": { width: 2200, height: 1467, position: "50% 50%" },
+  "recruitment-scheduling": { width: 2200, height: 1467, position: "50% 50%" },
+  "customer-follow-up": { width: 2200, height: 3300, position: "50% 90%", squareCrop: true },
+  "operations-reporting": { width: 2200, height: 1238, position: "50% 50%" },
+  "hr-administrative-support-virtual-assistant": { width: 1376, height: 768, position: "50% 50%" },
+  "website-content-updates": { width: 1376, height: 768, position: "50% 50%" },
+  "academic-literature-search-support": { width: 1376, height: 768, position: "50% 50%" },
+  "workflow-automation-assistant": { width: 1376, height: 768, position: "50% 50%" },
+  "virtual-assistant-bookkeeping-services": { width: 1376, height: 768, position: "50% 50%" },
+  "event-planning-assistance": { width: 1376, height: 768, position: "50% 50%" },
+};
