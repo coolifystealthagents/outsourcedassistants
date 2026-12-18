@@ -1,22 +1,13 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { assertRetiredArticle, readSource, serviceContract } from './helpers/current-contracts.mjs';
 
-const record = readFileSync(new URL('../app/oct27-research.ts', import.meta.url), 'utf8');
-const renderer = readFileSync(new URL('../app/research/[slug]/page.tsx', import.meta.url), 'utf8');
-const slug = 'outsourcedassistants-sop-coverage-audit-oct27';
-const start = record.indexOf(`"slug": "${slug}"`);
-const end = record.indexOf('\n  {', start + 1);
-assert.notEqual(start, -1, 'selected research record must exist');
-assert.notEqual(end, -1, 'selected research record boundary must exist');
-const selected = record.slice(start, end);
-
-assert.match(selected, /"href": "\/services\/project-coordination"/);
-assert.match(selected, /"label": "Review project coordination support"/);
-assert.match(selected, /Your operations owner still decides which procedure changes, approvals, or access rules to adopt\./);
-assert.match(selected, /"updated": "2026-10-27"/);
-assert.doesNotMatch(selected, /"href": "\/contact"/);
+assertRetiredArticle('research', 'outsourcedassistants-sop-coverage-audit-oct27');
+const { service, playbook } = serviceContract('project-coordination');
+assert.match(service.work.join(' '), /approved tracker with source notes/);
+assert.match(playbook.starter, /escalation path for scope changes/);
+assert.match(playbook.faq.answer, /Milestone commitments and scope decisions remain with the project owner/);
+const renderer = readSource('app/research/[slug]/page.tsx');
 assert.match(renderer, /href=\{post\.nextDecision\.href\}/);
-assert.match(renderer, /modifiedTime: post\.updated \?\? post\.published/);
-assert.match(renderer, /dateModified: post\.updated \?\? post\.published/);
-
-console.log('PASS: SOP coverage research uses a data-owned project-coordination handoff with owner boundaries');
+assert.match(renderer, /modifiedTime:\s*post\.updated\s*\?\?\s*post\.published/);
+assert.match(renderer, /dateModified:\s*post\.updated\s*\?\?\s*post\.published/);
+console.log('PASS: retired SOP study stays unpublished; project coordination preserves owner decisions and research handoff rendering');

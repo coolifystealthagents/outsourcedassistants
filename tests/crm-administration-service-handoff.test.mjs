@@ -1,17 +1,10 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { assertRetiredArticle, serviceContract } from './helpers/current-contracts.mjs';
 
-const source = readFileSync(new URL('../app/data.ts', import.meta.url), 'utf8');
-const start = source.indexOf("'crm-administration-virtual-assistant-guide':");
-const end = source.indexOf("'filipino-assistant-client-onboarding-checklist':", start);
-assert.ok(start >= 0 && end > start, 'CRM fallback record must have valid boundaries');
-const record = source.slice(start, end);
-
-assert.match(record, /updated: '2026-09-26'/, 'the substantive guide edit must refresh its modified date');
-assert.match(record, /href: '\/services\/crm-administration'/, 'the handoff must use the matching existing service');
-assert.match(record, /review Philippines CRM administration support/, 'the service link must name the reader-facing next step');
-assert.match(record, /The authorized owner still decides on merges, protected fields, identity, and policy exceptions\./, 'the guide must keep consequential CRM decisions with the owner');
-assert.match(record, /Keep identity, merges, protected-field changes, consent decisions, and policy exceptions with the authorized owner\./, 'the service handoff must retain its CRM-specific owner boundary');
-assert.doesNotMatch(record, /assistant\s+(?:can|will|may)\s+(?:approve|merge|decide)/i, 'the guide must not assign merges or approval to an assistant');
-
-console.log('PASS: CRM administration data-owned service handoff preserves owner boundaries');
+assertRetiredArticle('blog', 'crm-administration-virtual-assistant-guide');
+const { service, playbook, brief } = serviceContract('crm-administration');
+assert.match(service.work.join(' '), /Route duplicates, ownership, and consent questions/);
+assert.match(brief.faq.answer, /Route forecast, qualification, or ownership decisions to the sales owner/);
+assert.match(playbook.starter, /owner responsible for protected fields and consent/);
+assert.match(playbook.scenarios.join(' '), /hold the ownership or merge decision for the sales owner/);
+console.log('PASS: retired CRM guide stays unpublished; CRM service preserves controlled field and merge decisions');
