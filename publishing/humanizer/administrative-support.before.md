@@ -36,15 +36,15 @@ A short list can guide each day. Mark what is done and what still needs a hand.
 
 Entry-level job posts tend to list the same core tasks. You may answer phones, greet guests, and keep files neat. Many posts also ask for data entry and date help.
 
-The table below shows sample entry-level roles by city and state. We found these listings in a saved search on December 8, 2026. The pay ranges are just samples, not offers from these firms.
+These sample roles cover three locations from a saved search on December 8, 2026. We do not have verified pay rates for these three postings.
 
-| Location | Sample listing | Typical duties | Example pay range (illustrative) |
+| Location | Sample listing | Typical duties | National BLS median wage, May 2025 |
 | --- | --- | --- | --- |
-| Austin, TX | Entry-Level Administrative Assistant (Glassdoor) | Scheduling, email, filing, data entry | $18-$23 per hour |
-| North Carolina | Administrative Assistant (ZipRecruiter) | Phone support, records, supply orders | $17-$22 per hour |
-| Tucson, AZ | Admin Assistant I (ZipRecruiter) | Front desk, documents, calendar help | $17-$22 per hour |
+| Austin, TX | Entry-Level Administrative Assistant (Glassdoor) | Scheduling, email, filing, data entry | $23.23 per hour |
+| North Carolina | Administrative Assistant (ZipRecruiter) | Phone support, records, supply orders | $23.23 per hour |
+| Tucson, AZ | Admin Assistant I (ZipRecruiter) | Front desk, documents, calendar help | $23.23 per hour |
 
-These sample pay ranges come from the BLS median wage of $23.23 per hour in May 2025. They are not offers from these firms.
+The Bureau of Labor Statistics reports a national median wage of $23.23 per hour for secretaries and administrative assistants in May 2025. That figure covers all workers in the occupation across the country. It is not an entry-level rate, a local rate, or an offer from these firms.
 
 Pay and tasks can shift by city and by line of work. Read the full post before you apply. Ask what fills most of the day.
 

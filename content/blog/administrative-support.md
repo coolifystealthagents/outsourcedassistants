@@ -36,15 +36,15 @@ A short list can guide each day. Mark what is done and what still needs a hand.
 
 Entry-level job posts tend to list the same core tasks. You may answer phones, greet guests, and keep files neat. Many posts also ask for data entry and date help.
 
-These sample roles cover three locations from a saved search on December 8, 2026. We do not have verified pay rates for these three postings.
+These sample roles cover three locations from a saved search on December 8, 2026. We could not verify pay or duties for these three postings, so the table lists only the title, location, and source.
 
-| Location | Sample listing | Typical duties | National BLS median wage, May 2025 |
-| --- | --- | --- | --- |
-| Austin, TX | Entry-Level Administrative Assistant (Glassdoor) | Scheduling, email, filing, data entry | $23.23 per hour |
-| North Carolina | Administrative Assistant (ZipRecruiter) | Phone support, records, supply orders | $23.23 per hour |
-| Tucson, AZ | Admin Assistant I (ZipRecruiter) | Front desk, documents, calendar help | $23.23 per hour |
+| Location | Observed title | Source |
+| --- | --- | --- |
+| Austin, TX | Entry-Level Administrative Assistant | Glassdoor |
+| North Carolina | Administrative Assistant | ZipRecruiter |
+| Tucson, AZ | Admin Assistant I | ZipRecruiter |
 
-The Bureau of Labor Statistics reports a national median wage of $23.23 per hour for secretaries and administrative assistants in May 2025. That figure covers all workers in the occupation across the country. It is not an entry-level rate, a local rate, or an offer from these firms.
+The [Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm) reports a national median wage of $23.23 per hour for secretaries and administrative assistants in May 2025. That figure covers all workers in the occupation across the country. It is not an entry-level rate, a local rate, or an offer from these firms.
 
 Pay and tasks can shift by city and by line of work. Read the full post before you apply. Ask what fills most of the day.
 
