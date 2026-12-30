@@ -1,0 +1,25 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/administrative-support.before.md",
+  "before_sha256": "dd13130c5ea33cbb19360680b85e48dc7252e4913e5dd62edc1764977161cdfe",
+  "audit_path": "publishing/humanizer/administrative-support.audit.md",
+  "final_sha256": "4b37de574570d1e25c0cf27337d027d0a0fc4a8b34020a10573fcde5a0740770",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Administrative Support",
+    "Overview of administrative support roles",
+    "Entry-level administrative assistant job descriptions",
+    "Skills and qualifications required",
+    "Role of administrative support in business efficiency",
+    "Career paths and growth opportunities",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

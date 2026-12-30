@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { CTA, Footer, Header, JsonLd } from '../../components';
 import EditorialToc from '../../EditorialToc';
+import OwnerSheetArticle from '../../OwnerSheetArticle';
 import { blogDetails, blogFallbacks, blogPosts, site } from '../../data';
 import { august12BlogDetails } from '../../august12-blog';
 import { aug13BlogDetails } from '../../aug13-blog';
@@ -82,6 +83,10 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
   const { slug } = await params;
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) notFound();
+  if (post.slug === 'administrative-support') {
+    const sheetPost = post as any;
+    return <OwnerSheetArticle slug={sheetPost.slug} title={sheetPost.title} description={sheetPost.excerpt} image={sheetPost.image} published={sheetPost.published} minutes={sheetPost.minutes} />;
+  }
 
   const detail = blogDetails[post.slug as DetailSlug];
   const fallback = blogFallbacks[post.slug as FallbackSlug];
