@@ -301,7 +301,7 @@ export default function OwnerSheetArticle({
           </details>
 
           <div className="owner-article-grid">
-            <div className="owner-article-body" data-owner-article-body>
+            <div className="owner-article-body" data-article-body data-owner-article-body>
               {renderBlocks(intro, 'intro')}
               <BannerView banner={BANNERS[0]} index={1} />
               {sections.map((section, index) => (
