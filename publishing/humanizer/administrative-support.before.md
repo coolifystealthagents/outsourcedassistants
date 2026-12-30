@@ -20,7 +20,7 @@ A person in this role helps the whole team do its best work. Many firms call thi
 
 ## Overview of administrative support roles
 
-This work covers the routine tasks that keep an office in shape. The U.S. Bureau of Labor Statistics (BLS) says these workers keep files, dates, and records in good shape. They do this work in nearly every kind of firm.
+This work covers the routine tasks that keep an office in order. The Bureau of Labor Statistics (BLS) says these workers keep files, dates, and records neat. They do this work in nearly every kind of firm.
 
 Some workers sit at a front desk and greet guests. Others work from home and help a team online. They may plan trips, draft notes, or sort the mail.
 
@@ -28,7 +28,7 @@ This role helps the whole team stay calm. When one person tracks the small stuff
 
 A good match is a person who likes order. You do not need to be loud or pushy. You just need to care about the small details and keep your word.
 
-The role may look calm at first. In truth, it asks you to juggle a few tasks at once.
+The role may look calm at first. The work still asks you to juggle a few tasks at once.
 
 A short list can guide each day. Mark what is done and what still needs a hand.
 
@@ -72,9 +72,9 @@ Privacy matters each day. You may see names, pay, or health notes. Follow the fi
 
 Good administrative support helps a firm run with less stress. When dates and files stay in order, work does not pile up. Small delays fade, and key tasks finish on time.
 
-It also saves cash in quiet ways. A neat office needs fewer last-minute fixes and less late work. A virtual assistant can run routine tasks while the owner seeks new work.
+It also saves cash in small ways. A neat office needs fewer last-minute fixes and less late work. A virtual assistant can run routine tasks while the owner seeks new work.
 
-The handoff is the key. A handoff is when one person gives a task to the next. The task should come with clear notes and a due date.
+A handoff is when one person gives a task to the next. The task should come with clear notes and a due date. That way the next person knows what done looks like.
 
 If you want help with trips and bookings, you can read about [travel planning support](https://outsourcedassistants.com/services/travel-planning-support). That kind of handoff keeps routine work with the support team. It lets the firm stay set on its main goals.
 
@@ -98,7 +98,7 @@ You do not need to know it all on day one. Ask good questions and write down the
 
 Keep a note of what you learn each month. Small wins add up over a year.
 
-The work also teaches skills that travel well. A neat schedule, a clear note, and a calm call can help in any role. That makes this role a solid first step.
+The work also teaches skills that travel well. A neat schedule, a clear note, and a calm call can help in any role. They can also help you learn a new field.
 
 ## References
 
